@@ -1,0 +1,19 @@
+README.md
+  s_a0b1204fc6d45b::t_3c6fa579c90463 1-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "379ef4ff7691899961f7558cc6a05748c0d435d7",
+  "prompts": {},
+  "sessions": {
+    "s_a0b1204fc6d45b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "298c6faa-9325-475b-8cf1-c543b67eb1fd",
+        "model": "claude-haiku-4-5-20251001"
+      },
+      "human_author": "Neptune <jimno.1for@gmail.com>"
+    }
+  }
+}
