@@ -1,0 +1,6 @@
+version: 1
+raw_path: {{RAW_PATH}}
+wiki_path: {{WIKI_PATH}}
+created: {{CREATED}}
+# 顶层主题钉死（见 skill 的 assets/reference.md）。确需新增顶层主题时在此声明，例如：
+# extra_topics: "topic-a, topic-b"
